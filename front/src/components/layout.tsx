@@ -1,13 +1,15 @@
 import { type ReactNode } from "react";
 import Navbar from "./navbar";
-import { Box } from "@chakra-ui/react";
+import Footer from "./footer";
+import { Flex, Box } from "@chakra-ui/react";
 
 const Layout = ({ children }: { children: ReactNode }) => {
   return (
-    <Box>
+    <Flex direction="column" minH="100vh">
       <Navbar />
-      <Box>{children}</Box>
-    </Box>
+      <Box flex="1">{children}</Box>
+      <Footer />
+    </Flex>
   );
 };
 
