@@ -11,6 +11,7 @@ import {
   Image,
 } from "@chakra-ui/react";
 import logo from "../image/logo.png";
+import BackHomeButton from "../components/backHomeButton";
 
 const Login = () => {
   const { signin } = useAuth();
@@ -36,6 +37,7 @@ const Login = () => {
 
   return (
     <Box maxW="400px" mx="auto" mt="100px" p="8" borderWidth="1px" borderRadius="lg">
+      <BackHomeButton />
       <Image src={logo} alt="Logo" width="100px" mb="4" />
       <Heading mb="6" textAlign="center">Connexion</Heading>
       <form onSubmit={handleSubmit}>
